@@ -2,7 +2,7 @@
 
 Site pessoal de Gustavo Godoy (GitHub [Godoy94](https://github.com/Godoy94)), desenvolvedor front-end em São Paulo. A página apresenta uma introdução curta e oito repositórios públicos, com demonstração quando ela já existe.
 
-O texto está em português (pt-BR). Não há histórico de emprego, anos de experiência, certificações nem dados de contato além do GitHub: o que só o Gustavo sabe está marcado como **TODO**.
+O texto está em português (pt-BR). O contato público é o GitHub, o LinkedIn e o e-mail. Currículo e URL do site no ar continuam marcados como **TODO**. Não há histórico de emprego, anos de experiência nem certificações.
 
 ## Stack
 
@@ -48,8 +48,6 @@ Este portfólio ainda não tem URL pública. Os projetos com demonstração são
 
 Antes de enviar o link a recrutadores, substitua estes TODOs em `index.html`:
 
-- **LinkedIn:** o item de contato marcado `TODO: URL do LinkedIn`.
-- **E-mail:** o item marcado `TODO: e-mail de contato` (use um link `mailto:`).
 - **Currículo:** o item marcado `TODO: link do currículo em PDF`.
 - **URL pública do portfólio:** o comentário no `<head>` pede `rel="canonical"`, `og:url` e `og:image` com a URL absoluta, depois do deploy.
 - **Foto:** a imagem atual é `assets/me-img.png`, que já estava no repositório. Troque o arquivo se quiser outra foto e mantenha o texto alternativo.
